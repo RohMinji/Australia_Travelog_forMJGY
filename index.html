@@ -89,7 +89,21 @@
   .edit-row .etools button{border:none;background:var(--cream);border:1px solid var(--line);border-radius:8px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--harbour);}
   .edit-row .etools button.danger{color:var(--coral);}
   .itin-toolbar{display:flex;gap:8px;padding:0 16px 10px;align-items:center;}
-  .itin-toolbar .sync-status{font-size:11px;opacity:.5;flex:1;}
+  .itin-toolbar .sync-status{font-size:11px;opacity:.5;flex:0 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .search-wrap{position:relative;flex:1;min-width:56px;}
+  .search-wrap input{width:100%;border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:7px 28px;font-size:12px;outline:none;color:var(--ink);min-width:0;}
+  .search-wrap .search-icon{position:absolute;left:9px;top:50%;transform:translateY(-50%);opacity:.45;display:flex;pointer-events:none;}
+  .search-wrap .search-icon svg{width:13px;height:13px;}
+  .search-clear{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:none;background:none;cursor:pointer;opacity:.45;padding:5px;display:flex;}
+  .search-clear svg{width:12px;height:12px;}
+  .search-results{padding:4px 0 28px;}
+  .search-result{margin:0 16px 10px;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:12px 14px;cursor:pointer;}
+  .search-result .sr-day{font-size:11px;font-weight:700;color:var(--harbourLight);margin:0 0 4px;}
+  .search-result .sr-time{font-size:12px;font-weight:700;color:var(--coral);margin-right:6px;}
+  .search-result .sr-name{font-size:14px;font-weight:600;margin:4px 0 2px;}
+  .search-result .sr-meta{font-size:12px;opacity:.6;margin:2px 0 0;display:flex;align-items:flex-start;gap:4px;}
+  .search-empty{text-align:center;font-size:13px;opacity:.4;padding:36px 16px;display:flex;flex-direction:column;align-items:center;gap:8px;}
+  .day-card.highlight{outline:2px solid var(--coral);}
   .packing-box{background:#EAF6EF;border:1px solid #CFE8D9;border-radius:14px;padding:10px 12px;margin-bottom:12px;}
   .packing-label{font-size:11px;font-weight:700;color:var(--gumDark);display:flex;align-items:center;gap:5px;margin:0 0 7px;}
   .packing-tags{display:flex;flex-wrap:wrap;gap:6px;}
@@ -438,6 +452,7 @@ const state = {
   editDay: null,
   editBackup: null,
   itinerarySynced: false,
+  itinSearch: "",
   expDay: 2,
   expenses: [],
   expForm: { place:"", item:"", aud:"", photo:null, photoName:"" },
@@ -504,6 +519,7 @@ const ICON = {
   walk:'<svg class="icon" viewBox="0 0 24 24"><circle cx="13" cy="4" r="1.5"/><path d="M10 22l1-6-2-2 1-5 3 2 2 4 3 1M9 14l-3 2v6"/></svg>',
   car:'<svg class="icon" viewBox="0 0 24 24"><path d="M5 17h14M5 17a2 2 0 1 0 4 0M15 17a2 2 0 1 0 4 0M3 17V11l2-5h14l2 5v6"/></svg>',
   info2:'<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>',
+  search:'<svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>',
 };
 
 /* ---------------- helpers ---------------- */
@@ -616,7 +632,7 @@ function renderTabContent(){
   if(state.tab==="diary") c.innerHTML = DiaryTab();
   if(state.tab==="info") c.innerHTML = InfoTab();
   bindTabEvents();
-  if(state.tab==="info" && state.pendingScrollTo){
+  if((state.tab==="info"||state.tab==="itinerary") && state.pendingScrollTo){
     const target = document.getElementById(state.pendingScrollTo);
     if(target){
       target.scrollIntoView({behavior:"smooth", block:"start"});
@@ -697,13 +713,52 @@ function renderTimeline(dayId, items){
   return html;
 }
 
+// search across every day's itinerary items by name/address/desc/note
+function searchItineraryItems(q){
+  const needle = q.trim().toLowerCase();
+  if(!needle) return [];
+  const results = [];
+  state.days.forEach(day=>{
+    (state.itinerary[day.id]||[]).forEach(item=>{
+      const haystack = [item.name, item.address, item.desc, item.note].filter(Boolean).join(" ").toLowerCase();
+      if(haystack.includes(needle)) results.push({ day, item });
+    });
+  });
+  return results;
+}
+
+function SearchResultsHtml(q){
+  if(!q.trim()) return "";
+  const results = searchItineraryItems(q);
+  if(results.length===0){
+    return `<div class="search-empty">${ICON.search}"${q}"에 대한 검색 결과가 없어요.</div>`;
+  }
+  return `<div class="search-results">${results.map(({day,item})=>`
+    <div class="search-result" data-gotoday="${day.id}">
+      <p class="sr-day">DAY ${day.id} · ${day.md} (${day.wd}) · ${day.label}</p>
+      <p class="sr-name"><span class="sr-time">${item.time}</span>${item.name}</p>
+      ${item.address && item.address!=="-" ? `<p class="sr-meta">${ICON.pin} ${item.address}</p>` : ""}
+      ${item.desc?`<p class="sr-meta">${item.desc}</p>`:""}
+      ${item.note?`<p class="sr-meta">${ICON.info} ${item.note}</p>`:""}
+    </div>
+  `).join("")}</div>`;
+}
+
 function ItineraryTab(){
+  const qRaw = state.itinSearch || "";
+  const qTrim = qRaw.trim();
   return `
   <div class="itin-toolbar" style="padding-top:14px;">
     <span class="sync-status">${state.itinerarySynced?`${ICON.check} GitHub와 동기화됨`:'로컬에만 저장됨'}</span>
+    <div class="search-wrap">
+      <span class="search-icon">${ICON.search}</span>
+      <input type="text" id="itinSearchInput" placeholder="일정 검색" value="${qRaw}" />
+      <button type="button" class="search-clear" id="itinSearchClear" style="display:${qTrim?'flex':'none'};" aria-label="검색어 지우기">${ICON.x}</button>
+    </div>
     <button class="btn" id="saveItinerary" style="background:var(--harbour);">${state.github.connected?ICON.github:ICON.save} ${state.github.connected?'GitHub에 전체 저장':'전체 다운로드'}</button>
   </div>
-  <div style="padding:0 0 28px;">
+  <div id="itinSearchPanel" style="display:${qTrim?'block':'none'};">${SearchResultsHtml(qRaw)}</div>
+  <div id="itinDayList" style="display:${qTrim?'none':'block'};padding:0 0 28px;">
     ${state.days.map(day=>{
       const items = withMapNumbers(day.id);
       const open = state.openDay===day.id;
@@ -711,7 +766,7 @@ function ItineraryTab(){
       const hasPins = items.some(i=>i.lat);
       const mapOpen = !!state.mapOpenDays[day.id];
       return `
-      <div class="day-card">
+      <div class="day-card" id="day-${day.id}">
         <button class="day-head" data-day="${day.id}">
           <div class="day-badge"><span class="t1">DAY</span><span class="t2">${day.id}</span></div>
           <div class="day-head-info">
@@ -938,8 +993,47 @@ function InfoTab(){
 }
 
 /* ---------------- events ---------------- */
+function bindSearchResultClicks(){
+  document.querySelectorAll("#itinSearchPanel [data-gotoday]").forEach(el=>{
+    el.onclick = ()=>{
+      const dayId = Number(el.dataset.gotoday);
+      state.itinSearch = "";
+      state.openDay = dayId;
+      state.pendingScrollTo = "day-" + dayId;
+      renderTabContent();
+    };
+  });
+}
+
 function bindTabEvents(){
   if(state.tab==="itinerary"){
+    // itinerary search — update only the search panel/input, so the input never loses focus while typing
+    const searchInput = document.getElementById("itinSearchInput");
+    const searchClear = document.getElementById("itinSearchClear");
+    const searchPanel = document.getElementById("itinSearchPanel");
+    const dayList = document.getElementById("itinDayList");
+    const updateSearchUI = ()=>{
+      const q = (state.itinSearch || "").trim();
+      if(dayList) dayList.style.display = q? "none":"block";
+      if(searchPanel){
+        searchPanel.style.display = q? "block":"none";
+        searchPanel.innerHTML = SearchResultsHtml(state.itinSearch || "");
+        bindSearchResultClicks();
+      }
+      if(searchClear) searchClear.style.display = q? "flex":"none";
+    };
+    if(searchInput){
+      searchInput.oninput = ()=>{ state.itinSearch = searchInput.value; updateSearchUI(); };
+    }
+    if(searchClear){
+      searchClear.onclick = ()=>{
+        state.itinSearch = "";
+        if(searchInput){ searchInput.value = ""; searchInput.focus(); }
+        updateSearchUI();
+      };
+    }
+    bindSearchResultClicks();
+
     document.querySelectorAll(".day-head").forEach(b=>{
       b.onclick = ()=>{
         const id = Number(b.dataset.day);
