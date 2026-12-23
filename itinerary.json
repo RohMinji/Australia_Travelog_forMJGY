@@ -148,16 +148,6 @@
         "lng": 151.2126457
       },
       {
-        "time": "9:30",
-        "name": "Harry's Café de Wheels (타이거 파이)",
-        "address": "Cowper Wharf Roadway, Woolloomooloo NSW 2011",
-        "hours": "09:00–22:00",
-        "desc": "1938년부터 이어진 시드니 대표 미트파이 — 오페라 바는 지나가는 길에 구경만, 내부는 시끄러워서 패스",
-        "note": "",
-        "lat": -33.8692049,
-        "lng": 151.2211607
-      },
-      {
         "time": "10:30",
         "name": "시드니 오페라하우스",
         "address": "Bennelong Point, Sydney NSW 2000",
@@ -166,6 +156,26 @@
         "note": "온라인 사전예약 권장",
         "lat": -33.8567844,
         "lng": 151.2152967
+      },
+      {
+        "time": "12:00",
+        "name": "로열 보타닉 가든",
+        "address": "Mrs Macquaries Rd, Sydney NSW 2000",
+        "hours": "07:00–17:00",
+        "desc": "하버뷰 정원 산책, 오페라하우스·하버브릿지 조망, 무료 입장",
+        "note": "",
+        "lat": -33.8641859,
+        "lng": 151.2165708
+      },
+      {
+        "time": "13:15",
+        "name": "미세스 맥쿼리 포인트",
+        "address": "Mrs Macquaries Point, Sydney NSW 2000",
+        "hours": "24시간",
+        "desc": "오페라하우스·하버브릿지 동시 조망, 돌 의자(Mrs Macquarie's Chair)",
+        "note": "비가 그치면 방문 · 천문대 이동 전 들르기",
+        "lat": -33.8593976,
+        "lng": 151.2222374
       },
       {
         "time": "15:00",
@@ -186,6 +196,16 @@
         "note": "성수기, 미리 예약 · 스테이크는 적당히, 사이드가 맛있으니 사이드 위주로 많이 주문하기",
         "lat": -33.865653,
         "lng": 151.2104365
+      },
+      {
+        "time": "9:30",
+        "name": "Harry's Café de Wheels (타이거 파이)",
+        "address": "Cowper Wharf Roadway, Woolloomooloo NSW 2011",
+        "hours": "09:00–22:00",
+        "desc": "1938년부터 이어진 시드니 대표 미트파이 — 오페라 바는 지나가는 길에 구경만, 내부는 시끄러워서 패스",
+        "note": "",
+        "lat": -33.8692049,
+        "lng": 151.2211607
       }
     ],
     "4": [
