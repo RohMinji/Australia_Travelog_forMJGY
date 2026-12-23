@@ -148,6 +148,16 @@
         "lng": 151.2126457
       },
       {
+        "time": "09:30",
+        "name": "Harry's Café de Wheels (타이거 파이)",
+        "address": "Cowper Wharf Roadway, Woolloomooloo NSW 2011",
+        "hours": "09:00–22:00",
+        "desc": "1938년부터 이어진 시드니 대표 미트파이 — 오페라 바는 지나가는 길에 구경만, 내부는 시끄러워서 패스",
+        "note": "",
+        "lat": -33.8692049,
+        "lng": 151.2211607
+      },
+      {
         "time": "10:30",
         "name": "시드니 오페라하우스",
         "address": "Bennelong Point, Sydney NSW 2000",
@@ -196,16 +206,6 @@
         "note": "성수기, 미리 예약 · 스테이크는 적당히, 사이드가 맛있으니 사이드 위주로 많이 주문하기",
         "lat": -33.865653,
         "lng": 151.2104365
-      },
-      {
-        "time": "9:30",
-        "name": "Harry's Café de Wheels (타이거 파이)",
-        "address": "Cowper Wharf Roadway, Woolloomooloo NSW 2011",
-        "hours": "09:00–22:00",
-        "desc": "1938년부터 이어진 시드니 대표 미트파이 — 오페라 바는 지나가는 길에 구경만, 내부는 시끄러워서 패스",
-        "note": "",
-        "lat": -33.8692049,
-        "lng": 151.2211607
       }
     ],
     "4": [
