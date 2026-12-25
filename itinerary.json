@@ -280,35 +280,25 @@
     ],
     "5": [
       {
-        "time": "07:00",
+        "time": "08:00",
+        "name": "패더데일 시드니 야생동물원 (Featherdale)",
+        "address": "Kildare Rd, Doonside NSW 2767",
+        "hours": "08:00–17:00",
+        "desc": "코알라 · 쿼카 · 웜뱃 관람, 코알라 쓰다듬기",
+        "note": "온라인 예약 권장 · 공휴일 영업시간 확인",
+        "lat": -33.7658201,
+        "lng": 150.8842415
+      },
+      {
+        "time": "10:30",
         "name": "차량 출발",
         "address": "-",
         "hours": "-",
-        "desc": "블루마운틴으로 이동 (약 2시간)",
+        "desc": "패더데일에서 블루마운틴(약 1시간 30분, 추정)",
         "note": ""
       },
       {
-        "time": "09:00",
-        "name": "에코 포인트 & 세자매봉",
-        "address": "Prince Henry Cliff Walk, Katoomba NSW 2780",
-        "hours": "24시간",
-        "desc": "블루마운틴 대표 전망대",
-        "note": "",
-        "lat": -33.7325833,
-        "lng": 150.3120446
-      },
-      {
-        "time": "10:00",
-        "name": "시닉월드",
-        "address": "1 Violet St, Katoomba NSW 2780",
-        "hours": "09:00–17:00(주말)",
-        "desc": "케이블카 & 스카이웨이",
-        "note": "일요일이라 주말 운영시간 적용",
-        "lat": -33.7288041,
-        "lng": 150.3012037
-      },
-      {
-        "time": "13:00",
+        "time": "12:00",
         "name": "Unique Patisserie (카툼바 점심)",
         "address": "169 Katoomba St, Katoomba NSW 2780",
         "hours": "09:00–17:00(수요일 휴무)",
@@ -318,17 +308,17 @@
         "lng": 150.311088
       },
       {
-        "time": "14:00",
-        "name": "링컨스 락",
-        "address": "51 Little Switzerland Dr, Wentworth Falls NSW 2782",
+        "time": "13:30",
+        "name": "에코 포인트 & 세자매봉",
+        "address": "Prince Henry Cliff Walk, Katoomba NSW 2780",
         "hours": "24시간",
-        "desc": "절벽 전망대",
-        "note": "주차 공간 협소",
-        "lat": -33.7401395,
-        "lng": 150.372104
+        "desc": "블루마운틴 대표 전망대",
+        "note": "",
+        "lat": -33.7325833,
+        "lng": 150.3120446
       },
       {
-        "time": "16:00",
+        "time": "15:00",
         "name": "귀환 출발",
         "address": "-",
         "hours": "-",
