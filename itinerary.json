@@ -33,14 +33,14 @@
       "date": "2026-12-26",
       "md": "12/26",
       "wd": "토",
-      "label": "박싱데이 & 쇼핑"
+      "label": "블루마운틴"
     },
     {
       "id": 6,
       "date": "2026-12-27",
       "md": "12/27",
       "wd": "일",
-      "label": "블루마운틴"
+      "label": "본다이 (맑은 날) / 박싱데이 쇼핑 (비 오는 날)"
     },
     {
       "id": 7,
@@ -280,108 +280,6 @@
     ],
     "5": [
       {
-        "time": "07:30",
-        "name": "A.P Bakery (오픈 샌드위치)",
-        "address": "80 Commonwealth St, Surry Hills NSW 2010",
-        "hours": "07:30–15:00",
-        "desc": "켜켜이 쌓은 오픈 샌드위치·페이스트리로 한국인들 사이에서 특히 유명한 곳",
-        "note": "",
-        "lat": -33.8793612,
-        "lng": 151.2110565
-      },
-      {
-        "time": "09:30",
-        "name": "차이나타운 — Royal Palace Seafood (얌차)",
-        "address": "393-399 Sussex St, Haymarket NSW 2000",
-        "hours": "09:30–23:00(토)",
-        "desc": "차이나타운 얌차 명소 — 하가우(새우딤섬), 차슈바오 추천",
-        "note": "",
-        "lat": -33.8779247,
-        "lng": 151.2046542
-      },
-      {
-        "time": "10:30",
-        "name": "패디스 마켓",
-        "address": "Hay St, Haymarket NSW 2000",
-        "hours": "10:00–18:00(수~일)",
-        "desc": "기념품 및 잡화 마켓",
-        "note": "",
-        "lat": -33.8800089,
-        "lng": 151.2035622
-      },
-      {
-        "time": "11:00",
-        "name": "하이드 파크",
-        "address": "Elizabeth St, Sydney NSW 2000",
-        "hours": "24시간",
-        "desc": "도심 속 공원",
-        "note": "",
-        "lat": -33.8715202,
-        "lng": 151.2116243
-      },
-      {
-        "time": "11:30",
-        "name": "세인트 메리 대성당",
-        "address": "St Marys Rd, Sydney NSW 2000",
-        "hours": "06:30–19:00(토·일)",
-        "desc": "고딕 양식 대성당",
-        "note": "",
-        "lat": -33.8711905,
-        "lng": 151.2133254
-      },
-      {
-        "time": "12:00",
-        "name": "퀸 빅토리아 빌딩 (QVB)",
-        "address": "455 George St, Sydney NSW 2000",
-        "hours": "09:00–18:00",
-        "desc": "박싱데이 세일, 역사적 쇼핑몰",
-        "note": "",
-        "lat": -33.8717161,
-        "lng": 151.2067008
-      },
-      {
-        "time": "13:00",
-        "name": "피트 스트리트 몰",
-        "address": "Pitt St, Sydney NSW 2000",
-        "hours": "-",
-        "desc": "메인 쇼핑 거리",
-        "note": "",
-        "lat": -33.8706,
-        "lng": 151.2086
-      },
-      {
-        "time": "13:30",
-        "name": "웨스트필드 시드니",
-        "address": "Cnr Pitt St Mall & Market St, Sydney NSW 2000",
-        "hours": "09:30–19:00",
-        "desc": "대형 쇼핑몰",
-        "note": "",
-        "lat": -33.8705723,
-        "lng": 151.208515
-      },
-      {
-        "time": "15:00",
-        "name": "마틴 플레이스",
-        "address": "Martin Pl, Sydney NSW 2000",
-        "hours": "-",
-        "desc": "금융가 거리",
-        "note": "",
-        "lat": -33.8676606,
-        "lng": 151.2098596
-      },
-      {
-        "time": "18:30",
-        "name": "BISTECCA (박싱데이 디너)",
-        "address": "3 Dalley St, Sydney NSW 2000",
-        "hours": "12:00–24:00",
-        "desc": "사촌 강추 스테이크하우스, 평점 4.7 — 비스테카 알라 피오렌티나 추천",
-        "note": "예약 권장",
-        "lat": -33.8632981,
-        "lng": 151.2078628
-      }
-    ],
-    "6": [
-      {
         "time": "07:00",
         "name": "차량 출발",
         "address": "-",
@@ -436,6 +334,84 @@
         "hours": "-",
         "desc": "",
         "note": ""
+      },
+      {
+        "time": "18:30",
+        "name": "BISTECCA (박싱데이 디너)",
+        "address": "3 Dalley St, Sydney NSW 2000",
+        "hours": "12:00–24:00",
+        "desc": "사촌 강추 스테이크하우스, 평점 4.7 — 비스테카 알라 피오렌티나 추천",
+        "note": "예약 권장",
+        "lat": -33.8632981,
+        "lng": 151.2078628
+      }
+    ],
+    "6": [
+      {
+        "time": "08:00",
+        "name": "날씨 확인",
+        "address": "",
+        "hours": "",
+        "desc": "맑으면 본다이 비치, 비 오면 박싱데이 쇼핑으로 변경",
+        "note": "쇼핑 대안: QVB, 피트 스트리트 몰, 웨스트필드 시드니, 마틴 플레이스"
+      },
+      {
+        "time": "09:00",
+        "name": "본다이 비치",
+        "address": "Bondi Beach NSW 2026",
+        "hours": "-",
+        "desc": "시드니 대표 해변",
+        "note": "",
+        "lat": -33.8914755,
+        "lng": 151.2766845
+      },
+      {
+        "time": "10:30",
+        "name": "본다이 아이스버그 클럽",
+        "address": "1 Notts Ave, Bondi Beach NSW 2026",
+        "hours": "11:00–22:00",
+        "desc": "오션풀 & 레스토랑",
+        "note": "",
+        "lat": -33.8950891,
+        "lng": 151.2743049
+      },
+      {
+        "time": "11:30",
+        "name": "D.Bowls Açaí Bondi",
+        "address": "18/110 Ramsgate Ave, Bondi Beach NSW 2026",
+        "hours": "08:00–17:00",
+        "desc": "시드니 최고의 아사이볼로 손꼽히는 곳 — 땅콩버터 토핑 필수",
+        "note": "",
+        "lat": -33.889556,
+        "lng": 151.281075
+      },
+      {
+        "time": "12:30",
+        "name": "브론테 비치",
+        "address": "Bronte Beach, Bronte NSW 2024",
+        "hours": "-",
+        "desc": "코스탈워크 경유지, 피크닉 명소",
+        "note": "",
+        "lat": -33.9034192,
+        "lng": 151.2682636
+      },
+      {
+        "time": "14:00",
+        "name": "쿠지 비치",
+        "address": "Coogee Beach, Coogee NSW 2034",
+        "hours": "-",
+        "desc": "브론테에서 클로벨리 경유 도보 약 45분 — 코스탈워크 종점",
+        "note": "강추받은 곳",
+        "lat": -33.9189677,
+        "lng": 151.2572993
+      },
+      {
+        "time": "15:30",
+        "name": "오후 자유시간",
+        "address": "-",
+        "hours": "-",
+        "desc": "",
+        "note": "크리스마스 당일 상점·레스토랑 다수 휴무, 알코올 반입(BYO) 금지"
       }
     ],
     "7": [
@@ -814,6 +790,16 @@
         "note": "",
         "lat": -33.8972123,
         "lng": 151.1789963
+      },
+      {
+        "time": "19:30",
+        "name": "Great Opera Hits (Joan Sutherland Theatre)",
+        "address": "Sydney Opera House, Bennelong Point, Sydney NSW 2000",
+        "hours": "",
+        "desc": "1월 1일 저녁 공연",
+        "note": "예매 확인 필요 · 저녁 식사 일정과 시간이 겹치는지 확인",
+        "lat": -33.8568,
+        "lng": 151.2153
       }
     ],
     "12": [
