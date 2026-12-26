@@ -223,7 +223,7 @@
         "time": "11:00",
         "name": "HisStory Church (히즈스토리)",
         "address": "60 Good St, Granville NSW 2142",
-        "hours": "",
+        "hours": "-",
         "desc": "",
         "note": "",
         "lat": -33.8294565,
@@ -253,7 +253,7 @@
         "time": "15:30",
         "name": "소현이네 도착",
         "address": "Canberra St, Oxley Park NSW 2760",
-        "hours": "",
+        "hours": "-",
         "desc": "보드게임",
         "note": ""
       },
@@ -261,7 +261,7 @@
         "time": "21:00",
         "name": "맥도날드 (포장)",
         "address": "Canberra St, Oxley Park NSW 2760",
-        "hours": "",
+        "hours": "-",
         "desc": "",
         "note": ""
       },
@@ -269,7 +269,7 @@
         "time": "22:00",
         "name": "오버워치 게임",
         "address": "Canberra St, Oxley Park NSW 2760",
-        "hours": "",
+        "hours": "-",
         "desc": "",
         "note": ""
       }
@@ -327,7 +327,7 @@
         "time": "08:00",
         "name": "날씨 확인",
         "address": "",
-        "hours": "",
+        "hours": "-",
         "desc": "맑으면 본다이 비치, 비 오면 박싱데이 쇼핑으로 변경",
         "note": "쇼핑 대안: QVB, 피트 스트리트 몰, 웨스트필드 시드니, 마틴 플레이스"
       },
@@ -741,7 +741,7 @@
         "time": "19:30",
         "name": "Great Opera Hits (Joan Sutherland Theatre)",
         "address": "Sydney Opera House, Bennelong Point, Sydney NSW 2000",
-        "hours": "",
+        "hours": "-",
         "desc": "1월 1일 저녁 공연",
         "note": "예매 확인 필요 · 저녁 식사 일정과 시간이 겹치는지 확인",
         "lat": -33.8568,
