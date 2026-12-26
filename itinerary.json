@@ -26,7 +26,7 @@
       "date": "2026-12-25",
       "md": "12/25",
       "wd": "금",
-      "label": "크리스마스, 본다이"
+      "label": "크리스마스 (소현이네)"
     },
     {
       "id": 5,
@@ -54,7 +54,7 @@
       "date": "2026-12-29",
       "md": "12/29",
       "wd": "화",
-      "label": "타롱가 & 맨리"
+      "label": "맨리"
     },
     {
       "id": 9,
@@ -220,62 +220,52 @@
     ],
     "4": [
       {
-        "time": "09:00",
-        "name": "본다이 비치",
-        "address": "Bondi Beach NSW 2026",
-        "hours": "-",
-        "desc": "시드니 대표 해변",
-        "note": "",
-        "lat": -33.8914755,
-        "lng": 151.2766845
+        "time": "11:00",
+        "name": "소현이네 교회",
+        "address": "",
+        "hours": "",
+        "desc": "",
+        "note": ""
       },
       {
-        "time": "10:30",
-        "name": "본다이 아이스버그 클럽",
-        "address": "1 Notts Ave, Bondi Beach NSW 2026",
-        "hours": "11:00–22:00",
-        "desc": "오션풀 & 레스토랑",
-        "note": "",
-        "lat": -33.8950891,
-        "lng": 151.2743049
+        "time": "13:00",
+        "name": "버우드역 인근 마라탕",
+        "address": "",
+        "hours": "",
+        "desc": "",
+        "note": ""
       },
       {
-        "time": "11:30",
-        "name": "D.Bowls Açaí Bondi",
-        "address": "18/110 Ramsgate Ave, Bondi Beach NSW 2026",
-        "hours": "08:00–17:00",
-        "desc": "시드니 최고의 아사이볼로 손꼽히는 곳 — 땅콩버터 토핑 필수",
-        "note": "",
-        "lat": -33.889556,
-        "lng": 151.281075
-      },
-      {
-        "time": "12:30",
-        "name": "브론테 비치",
-        "address": "Bronte Beach, Bronte NSW 2024",
-        "hours": "-",
-        "desc": "코스탈워크 경유지, 피크닉 명소",
-        "note": "",
-        "lat": -33.9034192,
-        "lng": 151.2682636
-      },
-      {
-        "time": "14:00",
-        "name": "쿠지 비치",
-        "address": "Coogee Beach, Coogee NSW 2034",
-        "hours": "-",
-        "desc": "브론테에서 클로벨리 경유 도보 약 45분 — 코스탈워크 종점",
-        "note": "강추받은 곳",
-        "lat": -33.9189677,
-        "lng": 151.2572993
+        "time": "14:30",
+        "name": "버블티",
+        "address": "",
+        "hours": "",
+        "desc": "",
+        "note": ""
       },
       {
         "time": "15:30",
-        "name": "오후 자유시간",
-        "address": "-",
-        "hours": "-",
+        "name": "소현이네 도착",
+        "address": "",
+        "hours": "",
+        "desc": "보드게임",
+        "note": ""
+      },
+      {
+        "time": "21:00",
+        "name": "맥도날드 (포장)",
+        "address": "",
+        "hours": "",
         "desc": "",
-        "note": "크리스마스 당일 상점·레스토랑 다수 휴무, 알코올 반입(BYO) 금지"
+        "note": ""
+      },
+      {
+        "time": "22:00",
+        "name": "오버워치 게임",
+        "address": "",
+        "hours": "",
+        "desc": "",
+        "note": ""
       }
     ],
     "5": [
@@ -448,36 +438,6 @@
         "note": "예약 상세정보는 정보 탭 > 숙소 정보 참고",
         "lat": -33.8826478,
         "lng": 151.2036672
-      },
-      {
-        "time": "08:30",
-        "name": "서큘러키 페리 탑승",
-        "address": "Circular Quay, Sydney NSW 2000",
-        "hours": "-",
-        "desc": "",
-        "note": "",
-        "lat": -33.8611374,
-        "lng": 151.2126457
-      },
-      {
-        "time": "09:00",
-        "name": "타롱가 동물원",
-        "address": "Bradleys Head Rd, Mosman NSW 2088",
-        "hours": "09:30–16:30",
-        "desc": "코알라·캥거루 등 호주 동물, 하버뷰 케이블카",
-        "note": "",
-        "lat": -33.8435473,
-        "lng": 151.2413418
-      },
-      {
-        "time": "13:00",
-        "name": "서큘러키 복귀",
-        "address": "-",
-        "hours": "-",
-        "desc": "",
-        "note": "",
-        "lat": -33.8611374,
-        "lng": 151.2126457
       },
       {
         "time": "14:00",
