@@ -221,19 +221,23 @@
     "4": [
       {
         "time": "11:00",
-        "name": "소현이네 교회",
-        "address": "",
+        "name": "HisStory Church (히즈스토리)",
+        "address": "60 Good St, Granville NSW 2142",
         "hours": "",
         "desc": "",
-        "note": ""
+        "note": "",
+        "lat": -33.8294565,
+        "lng": 151.0122538
       },
       {
         "time": "13:00",
-        "name": "버우드역 인근 마라탕",
-        "address": "",
+        "name": "청킹마라탕 (Chungking Malatang, 버우드)",
+        "address": "158 Burwood Rd, Burwood NSW 2134",
         "hours": "",
         "desc": "",
-        "note": ""
+        "note": "",
+        "lat": -33.8765715,
+        "lng": 151.1040052
       },
       {
         "time": "14:30",
@@ -241,12 +245,12 @@
         "address": "",
         "hours": "",
         "desc": "",
-        "note": ""
+        "note": "가게 이름·주소 확인 필요 (지도 링크 확인 불가)"
       },
       {
         "time": "15:30",
         "name": "소현이네 도착",
-        "address": "",
+        "address": "Canberra St, Oxley Park NSW 2760",
         "hours": "",
         "desc": "보드게임",
         "note": ""
@@ -254,7 +258,7 @@
       {
         "time": "21:00",
         "name": "맥도날드 (포장)",
-        "address": "",
+        "address": "Canberra St, Oxley Park NSW 2760",
         "hours": "",
         "desc": "",
         "note": ""
@@ -262,7 +266,7 @@
       {
         "time": "22:00",
         "name": "오버워치 게임",
-        "address": "",
+        "address": "Canberra St, Oxley Park NSW 2760",
         "hours": "",
         "desc": "",
         "note": ""
