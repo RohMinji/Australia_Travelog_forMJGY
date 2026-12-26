@@ -231,9 +231,9 @@
       },
       {
         "time": "13:00",
-        "name": "청킹마라탕 (Chungking Malatang, 버우드)",
+        "name": "渝人码头 麻辣烫店 (Chungking Malatang)",
         "address": "158 Burwood Rd, Burwood NSW 2134",
-        "hours": "",
+        "hours": "11:00–00:00",
         "desc": "",
         "note": "",
         "lat": -33.8765715,
@@ -241,11 +241,13 @@
       },
       {
         "time": "14:30",
-        "name": "버블티",
-        "address": "",
-        "hours": "",
+        "name": "SOTEA (Burwood)",
+        "address": "75 Burwood Rd, Burwood NSW 2134",
+        "hours": "11:00–22:00",
         "desc": "",
-        "note": "가게 이름·주소 확인 필요 (지도 링크 확인 불가)"
+        "note": "",
+        "lat": -33.8755156,
+        "lng": 151.1038658
       },
       {
         "time": "15:30",
