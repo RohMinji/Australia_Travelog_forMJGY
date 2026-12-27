@@ -345,13 +345,31 @@
       },
       {
         "time": "15:00",
-        "name": "DFO Homebush · 쇼핑 (청바지, 남편 속옷)",
+        "name": "DFO Homebush · 쇼핑",
         "address": "3-5 Underwood Rd, Homebush NSW 2140",
         "hours": "09:00–19:00",
-        "desc": "청바지 구매 완료, 남편 속옷 구매 완료 · 저녁까지 쇼핑",
+        "desc": "Just Jeans 청바지 3벌 · Calvin Klein 남편 속옷 구매",
         "note": "",
         "lat": -33.855621899999996,
         "lng": 151.0767955
+      },
+      {
+        "time": "17:30",
+        "name": "Maharaja's Indian Cuisine · 커리 저녁",
+        "address": "3-5 Underwood Rd, Homebush NSW 2140",
+        "hours": "10:00–18:00",
+        "desc": "DFO 푸드코트 커리 저녁",
+        "note": "",
+        "lat": -33.8547412,
+        "lng": 151.0772871
+      },
+      {
+        "time": "19:00",
+        "name": "DiDi 타고 귀가",
+        "address": "",
+        "hours": "-",
+        "desc": "DFO에서 DiDi 차량으로 집 도착 (19:00 출발)",
+        "note": ""
       }
     ],
     "7": [
