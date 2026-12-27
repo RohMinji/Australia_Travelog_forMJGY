@@ -40,7 +40,7 @@
       "date": "2026-12-27",
       "md": "12/27",
       "wd": "일",
-      "label": "본다이 (맑은 날) / 박싱데이 쇼핑 (비 오는 날)"
+      "label": "서핑 (URBNSURF)"
     },
     {
       "id": 7,
@@ -61,7 +61,7 @@
       "date": "2026-12-30",
       "md": "12/30",
       "wd": "수",
-      "label": "파슬리 베이"
+      "label": "본다이 & 바닷가 (Vaucluse · Watsons Bay)"
     },
     {
       "id": 10,
@@ -324,34 +324,6 @@
     ],
     "6": [
       {
-        "time": "08:00",
-        "name": "날씨 확인",
-        "address": "",
-        "hours": "-",
-        "desc": "맑으면 본다이 비치, 비 오면 박싱데이 쇼핑으로 변경",
-        "note": "쇼핑 대안: QVB, 피트 스트리트 몰, 웨스트필드 시드니, 마틴 플레이스"
-      },
-      {
-        "time": "09:00",
-        "name": "본다이 비치",
-        "address": "Bondi Beach NSW 2026",
-        "hours": "-",
-        "desc": "시드니 대표 해변",
-        "note": "",
-        "lat": -33.8914755,
-        "lng": 151.2766845
-      },
-      {
-        "time": "10:30",
-        "name": "본다이 아이스버그 클럽",
-        "address": "1 Notts Ave, Bondi Beach NSW 2026",
-        "hours": "11:00–22:00",
-        "desc": "오션풀 & 레스토랑",
-        "note": "",
-        "lat": -33.8950891,
-        "lng": 151.2743049
-      },
-      {
         "time": "10:30",
         "name": "URBNSURF Sydney (서핑 강습, Beginner All Ages)",
         "address": "15 Hill Rd, Sydney Olympic Park NSW 2127",
@@ -360,44 +332,6 @@
         "note": "결제 완료 여부 확인 필요 (예약 장바구니 상태) · 본다이 일정과 시간 겹침",
         "lat": -33.836217999999995,
         "lng": 151.06720149999998
-      },
-      {
-        "time": "11:30",
-        "name": "D.Bowls Açaí Bondi",
-        "address": "18/110 Ramsgate Ave, Bondi Beach NSW 2026",
-        "hours": "08:00–17:00",
-        "desc": "시드니 최고의 아사이볼로 손꼽히는 곳 — 땅콩버터 토핑 필수",
-        "note": "",
-        "lat": -33.889556,
-        "lng": 151.281075
-      },
-      {
-        "time": "12:30",
-        "name": "브론테 비치",
-        "address": "Bronte Beach, Bronte NSW 2024",
-        "hours": "-",
-        "desc": "코스탈워크 경유지, 피크닉 명소",
-        "note": "",
-        "lat": -33.9034192,
-        "lng": 151.2682636
-      },
-      {
-        "time": "14:00",
-        "name": "쿠지 비치",
-        "address": "Coogee Beach, Coogee NSW 2034",
-        "hours": "-",
-        "desc": "브론테에서 클로벨리 경유 도보 약 45분 — 코스탈워크 종점",
-        "note": "강추받은 곳",
-        "lat": -33.9189677,
-        "lng": 151.2572993
-      },
-      {
-        "time": "15:30",
-        "name": "오후 자유시간",
-        "address": "-",
-        "hours": "-",
-        "desc": "",
-        "note": "크리스마스 당일 상점·레스토랑 다수 휴무, 알코올 반입(BYO) 금지"
       }
     ],
     "7": [
@@ -513,13 +447,13 @@
     "9": [
       {
         "time": "09:00",
-        "name": "파슬리 베이",
-        "address": "Parsley Rd, Vaucluse NSW 2030",
-        "hours": "24시간",
-        "desc": "안전한 하버 수영, 샤크넷 설치",
-        "note": "개인 차량 이동",
-        "lat": -33.8522487,
-        "lng": 151.2781447
+        "name": "본다이 비치",
+        "address": "Bondi Beach NSW 2026",
+        "hours": "-",
+        "desc": "시드니 대표 해변, 아침 산책",
+        "note": "12/27 본다이 일정에서 이동",
+        "lat": -33.8914755,
+        "lng": 151.2766845
       },
       {
         "time": "11:00",
