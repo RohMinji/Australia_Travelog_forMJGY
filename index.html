@@ -442,11 +442,21 @@ function findTransitLeg(day, fromName, toName) {
   return TRANSIT.find(t => t.day === day && fromName.includes(t.fromKey) && toName.includes(t.toKey));
 }
 
+/* ---------------- today's day (Sydney time) ---------------- */
+function pickTodayDay(days){
+  if(!days || !days.length) return null;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" });
+  const hit = days.find(d => d.date === today);
+  if(hit) return hit.id;
+  const sorted = [...days].sort((a,b)=> a.date < b.date ? -1 : 1);
+  return today < sorted[0].date ? sorted[0].id : sorted[sorted.length-1].id;
+}
+
 /* ---------------- state ---------------- */
 const state = {
   tab: "itinerary",
   days: JSON.parse(JSON.stringify(DEFAULT_DAYS)),
-  openDay: 2,
+  openDay: pickTodayDay(DEFAULT_DAYS),
   mapOpenDays: {},
   itinerary: JSON.parse(JSON.stringify(DEFAULT_ITINERARY)),
   editDay: null,
