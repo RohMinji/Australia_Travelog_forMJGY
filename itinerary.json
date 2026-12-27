@@ -450,20 +450,20 @@
         "name": "본다이 비치",
         "address": "Bondi Beach NSW 2026",
         "hours": "-",
-        "desc": "시드니 대표 해변, 아침 산책",
-        "note": "12/27 본다이 일정에서 이동",
+        "desc": "아침 산책 & 수영",
+        "note": "",
         "lat": -33.8914755,
         "lng": 151.2766845
       },
       {
         "time": "11:00",
-        "name": "니엘슨 파크",
-        "address": "6 Steele Point Rd, Vaucluse NSW 2030",
-        "hours": "07:00–19:00",
-        "desc": "샤크 비치, 피크닉",
-        "note": "",
-        "lat": -33.8530491,
-        "lng": 151.2674231
+        "name": "본다이 아이스버그 클럽",
+        "address": "1 Notts Ave, Bondi Beach NSW 2026",
+        "hours": "11:00–22:00",
+        "desc": "오션풀 & 레스토랑 구경",
+        "note": "요일별 영업시간 확인 권장",
+        "lat": -33.8950891,
+        "lng": 151.2743049
       },
       {
         "time": "13:00",
