@@ -451,7 +451,9 @@
         "address": "803-813 George St, Haymarket NSW 2000",
         "hours": "-",
         "desc": "체크인 후 씻고 휴식",
-        "note": ""
+        "note": "",
+        "lat": -33.8826478,
+        "lng": 151.20366719999998
       },
       {
         "time": "14:00",
@@ -474,42 +476,52 @@
       {
         "time": "15:30",
         "name": "타마라마 포인트 (Tamarama Point)",
-        "address": "",
-        "hours": "-",
+        "address": "31 Gaerloch Ave, Tamarama NSW 2026",
+        "hours": "24시간",
         "desc": "절벽 아래 해변 구경, 수영 가능하면 잠깐",
-        "note": ""
+        "note": "",
+        "lat": -33.9002713,
+        "lng": 151.2722617
       },
       {
         "time": "16:30",
         "name": "베이뷰 전망대 (Bay View Lookout)",
-        "address": "",
-        "hours": "-",
+        "address": "Bronte NSW 2024",
+        "hours": "24시간",
         "desc": "절벽 위에서 해안선 사진",
-        "note": ""
+        "note": "",
+        "lat": -33.9021664,
+        "lng": 151.2702573
       },
       {
         "time": "17:00",
         "name": "브론테 베이스 (Bronte Baths)",
-        "address": "",
-        "hours": "-",
+        "address": "Bronte Rd, Bronte NSW 2024",
+        "hours": "24시간",
         "desc": "바위 자연 풀장 · 브론테 해변 수영 (시간 되면)",
-        "note": ""
+        "note": "",
+        "lat": -33.9051993,
+        "lng": 151.2692995
       },
       {
         "time": "19:00",
         "name": "쿠지 해변 (Coogee Beach)",
-        "address": "",
-        "hours": "-",
+        "address": "Coogee NSW 2034",
+        "hours": "24시간",
         "desc": "해 지는 시간에 맞춰 노을 감상",
-        "note": ""
+        "note": "",
+        "lat": -33.918967699999996,
+        "lng": 151.2572993
       },
       {
         "time": "19:45",
         "name": "쿠지 → 숙소 (Central Studio, Haymarket)",
-        "address": "",
+        "address": "803-813 George St, Haymarket NSW 2000",
         "hours": "-",
         "desc": "버스 또는 디디 30~40분",
-        "note": ""
+        "note": "",
+        "lat": -33.8826478,
+        "lng": 151.20366719999998
       }
     ],
     "9": [
