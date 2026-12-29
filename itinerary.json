@@ -61,7 +61,7 @@
       "date": "2026-12-30",
       "md": "12/30",
       "wd": "수",
-      "label": "맨리"
+      "label": "파슬리 베이 & 왓슨스 베이"
     },
     {
       "id": 10,
@@ -526,57 +526,45 @@
     ],
     "9": [
       {
-        "time": "14:00",
-        "name": "맨리행 페리",
+        "time": "09:30",
+        "name": "서큘러키에서 왓슨스 베이행 페리",
         "address": "Circular Quay, Sydney NSW 2000",
         "hours": "-",
-        "desc": "",
+        "desc": "약 20~25분, 평일 20분 간격 · 짐은 12/29에 맡김",
         "note": ""
       },
       {
-        "time": "14:45",
-        "name": "맨리 비치",
-        "address": "Manly Beach, NSW",
+        "time": "10:00",
+        "name": "왓슨스 베이 선착장 도착",
+        "address": "Watsons Bay Wharf, Military Rd, Watsons Bay NSW 2030",
         "hours": "-",
-        "desc": "서핑 명소, 코르소 산책로",
+        "desc": "선착장에서 파슬리 베이까지 걸어서 약 20분",
+        "note": ""
+      },
+      {
+        "time": "10:30",
+        "name": "파슬리 베이 리저브 (Parsley Bay Reserve)",
+        "address": "Parsley Rd, Vaucluse NSW 2030",
+        "hours": "24시간",
+        "desc": "수영장(그물 안쪽), 놀이터, 피크닉",
         "note": "",
-        "lat": -33.7931501,
-        "lng": 151.2876488
+        "lat": -33.8522487,
+        "lng": 151.27814469999998
+      },
+      {
+        "time": "13:00",
+        "name": "왓슨스 베이 점심",
+        "address": "Watsons Bay, Vaucluse NSW 2030",
+        "hours": "-",
+        "desc": "선착장 주변 식당에서 점심",
+        "note": ""
       },
       {
         "time": "15:00",
-        "name": "Palmó Artisan Açaí",
-        "address": "2/41 Market Ln, Manly NSW 2095",
-        "hours": "07:15–15:30",
-        "desc": "맨리 대표 아사이볼 — OG 볼 추천",
-        "note": "",
-        "lat": -33.7976223,
-        "lng": 151.2863997
-      },
-      {
-        "time": "16:00",
-        "name": "맨리비치 자유시간",
-        "address": "-",
+        "name": "왓슨스 베이 → 서큘러키 페리 복귀",
+        "address": "Watsons Bay Wharf, Military Rd, Watsons Bay NSW 2030",
         "hours": "-",
-        "desc": "",
-        "note": ""
-      },
-      {
-        "time": "17:30",
-        "name": "Felons Seafood (피시앤칩스)",
-        "address": "West Esplanade, Manly NSW 2095",
-        "hours": "12:00–23:00(화~일)",
-        "desc": "맨리 워프 바로 위, 평점 4.4 — 비프탈로 튀김 감자칩 필수",
-        "note": "",
-        "lat": -33.7995125,
-        "lng": 151.2840075
-      },
-      {
-        "time": "19:00",
-        "name": "서큘러키 복귀",
-        "address": "-",
-        "hours": "-",
-        "desc": "",
+        "desc": "서큘러키행 페리로 복귀",
         "note": ""
       }
     ],
