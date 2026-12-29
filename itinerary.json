@@ -428,24 +428,30 @@
         "lng": 151.2036672
       },
       {
-        "time": "09:00",
-        "name": "본다이 비치",
-        "address": "Bondi Beach NSW 2026",
+        "time": "10:00",
+        "name": "소현이 집에서 출발",
+        "address": "",
         "hours": "-",
-        "desc": "아침 산책 & 수영",
-        "note": "",
-        "lat": -33.8914755,
-        "lng": 151.2766845
+        "desc": "소현이 집 출발",
+        "note": ""
       },
       {
         "time": "11:00",
-        "name": "본다이 아이스버그 클럽",
-        "address": "1 Notts Ave, Bondi Beach NSW 2026",
-        "hours": "11:00–22:00",
-        "desc": "오션풀 & 레스토랑 구경",
-        "note": "요일별 영업시간 확인 권장",
-        "lat": -33.8950891,
-        "lng": 151.2743049
+        "name": "THEECA 브런치",
+        "address": "1 Burton St, Darlinghurst NSW 2010",
+        "hours": "07:30–15:00",
+        "desc": "팬케이크, 브런치 식사",
+        "note": "",
+        "lat": -33.8783974,
+        "lng": 151.2145394
+      },
+      {
+        "time": "12:30",
+        "name": "Central Studio Sydney H 체크인",
+        "address": "803-813 George St, Haymarket NSW 2000",
+        "hours": "-",
+        "desc": "체크인 후 씻고 휴식",
+        "note": ""
       },
       {
         "time": "13:00",
@@ -458,6 +464,24 @@
         "lng": 151.2818157
       },
       {
+        "time": "13:30",
+        "name": "호텔 출발 → 본다이 (버스 440·379)",
+        "address": "",
+        "hours": "-",
+        "desc": "버스 440번 → 379번 환승으로 본다이 이동",
+        "note": ""
+      },
+      {
+        "time": "14:00",
+        "name": "본다이 아이스버그 클럽",
+        "address": "1 Notts Ave, Bondi Beach NSW 2026",
+        "hours": "11:00–22:00",
+        "desc": "오션풀 & 레스토랑 구경",
+        "note": "요일별 영업시간 확인 권장 · 12/29 오늘: 아이스버그 먼저, 그다음 본다이 비치",
+        "lat": -33.8950891,
+        "lng": 151.2743049
+      },
+      {
         "time": "14:00",
         "name": "캠프 코브 비치",
         "address": "Camp Cove Beach, NSW 2030",
@@ -466,6 +490,16 @@
         "note": "",
         "lat": -33.8390757,
         "lng": 151.2795163
+      },
+      {
+        "time": "15:00",
+        "name": "본다이 비치",
+        "address": "Bondi Beach NSW 2026",
+        "hours": "-",
+        "desc": "아침 산책 & 수영",
+        "note": "",
+        "lat": -33.8914755,
+        "lng": 151.2766845
       },
       {
         "time": "15:00",
