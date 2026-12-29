@@ -54,14 +54,14 @@
       "date": "2026-12-29",
       "md": "12/29",
       "wd": "화",
-      "label": "맨리"
+      "label": "본다이 & 바닷가 (Vaucluse · Watsons Bay)"
     },
     {
       "id": 9,
       "date": "2026-12-30",
       "md": "12/30",
       "wd": "수",
-      "label": "본다이 & 바닷가 (Vaucluse · Watsons Bay)"
+      "label": "맨리"
     },
     {
       "id": 10,
@@ -418,6 +418,58 @@
     ],
     "8": [
       {
+        "time": "09:00",
+        "name": "본다이 비치",
+        "address": "Bondi Beach NSW 2026",
+        "hours": "-",
+        "desc": "아침 산책 & 수영",
+        "note": "",
+        "lat": -33.8914755,
+        "lng": 151.2766845
+      },
+      {
+        "time": "11:00",
+        "name": "본다이 아이스버그 클럽",
+        "address": "1 Notts Ave, Bondi Beach NSW 2026",
+        "hours": "11:00–22:00",
+        "desc": "오션풀 & 레스토랑 구경",
+        "note": "요일별 영업시간 확인 권장",
+        "lat": -33.8950891,
+        "lng": 151.2743049
+      },
+      {
+        "time": "13:00",
+        "name": "Doyle's on the Beach (왓슨스베이 점심)",
+        "address": "11 Marine Parade, Watsons Bay NSW 2030",
+        "hours": "11:45–20:30(요일별 상이)",
+        "desc": "1885년부터 이어진 시드니 대표 피시앤칩스·시푸드",
+        "note": "",
+        "lat": -33.8428953,
+        "lng": 151.2818157
+      },
+      {
+        "time": "14:00",
+        "name": "캠프 코브 비치",
+        "address": "Camp Cove Beach, NSW 2030",
+        "hours": "-",
+        "desc": "스노클링 명소",
+        "note": "",
+        "lat": -33.8390757,
+        "lng": 151.2795163
+      },
+      {
+        "time": "15:00",
+        "name": "갭 파크",
+        "address": "Gap Road, Watsons Bay NSW 2030",
+        "hours": "24시간",
+        "desc": "절벽 전망대",
+        "note": "",
+        "lat": -33.846274,
+        "lng": 151.285666
+      }
+    ],
+    "9": [
+      {
         "time": "08:00",
         "name": "Central Studio Sydney H (짐 맡기기)",
         "address": "803-813 George St, Haymarket NSW 2000",
@@ -480,58 +532,6 @@
         "hours": "-",
         "desc": "",
         "note": ""
-      }
-    ],
-    "9": [
-      {
-        "time": "09:00",
-        "name": "본다이 비치",
-        "address": "Bondi Beach NSW 2026",
-        "hours": "-",
-        "desc": "아침 산책 & 수영",
-        "note": "",
-        "lat": -33.8914755,
-        "lng": 151.2766845
-      },
-      {
-        "time": "11:00",
-        "name": "본다이 아이스버그 클럽",
-        "address": "1 Notts Ave, Bondi Beach NSW 2026",
-        "hours": "11:00–22:00",
-        "desc": "오션풀 & 레스토랑 구경",
-        "note": "요일별 영업시간 확인 권장",
-        "lat": -33.8950891,
-        "lng": 151.2743049
-      },
-      {
-        "time": "13:00",
-        "name": "Doyle's on the Beach (왓슨스베이 점심)",
-        "address": "11 Marine Parade, Watsons Bay NSW 2030",
-        "hours": "11:45–20:30(요일별 상이)",
-        "desc": "1885년부터 이어진 시드니 대표 피시앤칩스·시푸드",
-        "note": "",
-        "lat": -33.8428953,
-        "lng": 151.2818157
-      },
-      {
-        "time": "14:00",
-        "name": "캠프 코브 비치",
-        "address": "Camp Cove Beach, NSW 2030",
-        "hours": "-",
-        "desc": "스노클링 명소",
-        "note": "",
-        "lat": -33.8390757,
-        "lng": 151.2795163
-      },
-      {
-        "time": "15:00",
-        "name": "갭 파크",
-        "address": "Gap Road, Watsons Bay NSW 2030",
-        "hours": "24시간",
-        "desc": "절벽 전망대",
-        "note": "",
-        "lat": -33.846274,
-        "lng": 151.285666
       }
     ],
     "10": [
