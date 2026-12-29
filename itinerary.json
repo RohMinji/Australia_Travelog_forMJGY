@@ -454,7 +454,7 @@
         "note": ""
       },
       {
-        "time": "13:30",
+        "time": "14:00",
         "name": "호텔 출발 → 본다이 (버스 440·379)",
         "address": "",
         "hours": "-",
@@ -462,7 +462,7 @@
         "note": ""
       },
       {
-        "time": "14:00",
+        "time": "14:30",
         "name": "본다이 아이스버그 클럽",
         "address": "1 Notts Ave, Bondi Beach NSW 2026",
         "hours": "11:00–22:00",
@@ -472,7 +472,7 @@
         "lng": 151.2743049
       },
       {
-        "time": "14:00",
+        "time": "14:30",
         "name": "캠프 코브 비치",
         "address": "Camp Cove Beach, NSW 2030",
         "hours": "-",
@@ -482,7 +482,7 @@
         "lng": 151.2795163
       },
       {
-        "time": "15:00",
+        "time": "15:30",
         "name": "본다이 비치",
         "address": "Bondi Beach NSW 2026",
         "hours": "-",
@@ -492,7 +492,7 @@
         "lng": 151.2766845
       },
       {
-        "time": "15:00",
+        "time": "15:30",
         "name": "갭 파크",
         "address": "Gap Road, Watsons Bay NSW 2030",
         "hours": "24시간",
