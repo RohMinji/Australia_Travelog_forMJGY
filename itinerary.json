@@ -472,34 +472,44 @@
         "lng": 151.2743049
       },
       {
-        "time": "14:30",
-        "name": "캠프 코브 비치",
-        "address": "Camp Cove Beach, NSW 2030",
+        "time": "15:30",
+        "name": "타마라마 포인트 (Tamarama Point)",
+        "address": "",
         "hours": "-",
-        "desc": "스노클링 명소",
-        "note": "",
-        "lat": -33.8390757,
-        "lng": 151.2795163
+        "desc": "절벽 아래 해변 구경, 수영 가능하면 잠깐",
+        "note": ""
       },
       {
-        "time": "15:30",
-        "name": "본다이 비치",
-        "address": "Bondi Beach NSW 2026",
+        "time": "16:30",
+        "name": "베이뷰 전망대 (Bay View Lookout)",
+        "address": "",
         "hours": "-",
-        "desc": "아침 산책 & 수영",
-        "note": "",
-        "lat": -33.8914755,
-        "lng": 151.2766845
+        "desc": "절벽 위에서 해안선 사진",
+        "note": ""
       },
       {
-        "time": "15:30",
-        "name": "갭 파크",
-        "address": "Gap Road, Watsons Bay NSW 2030",
-        "hours": "24시간",
-        "desc": "절벽 전망대",
-        "note": "",
-        "lat": -33.846274,
-        "lng": 151.285666
+        "time": "17:00",
+        "name": "브론테 베이스 (Bronte Baths)",
+        "address": "",
+        "hours": "-",
+        "desc": "바위 자연 풀장 · 브론테 해변 수영 (시간 되면)",
+        "note": ""
+      },
+      {
+        "time": "19:00",
+        "name": "쿠지 해변 (Coogee Beach)",
+        "address": "",
+        "hours": "-",
+        "desc": "해 지는 시간에 맞춰 노을 감상",
+        "note": ""
+      },
+      {
+        "time": "19:45",
+        "name": "쿠지 → 숙소 (Central Studio, Haymarket)",
+        "address": "",
+        "hours": "-",
+        "desc": "버스 또는 디디 30~40분",
+        "note": ""
       }
     ],
     "9": [
