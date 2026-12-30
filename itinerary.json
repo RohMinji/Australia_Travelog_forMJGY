@@ -588,7 +588,27 @@
         "note": ""
       },
       {
-        "time": "11:30",
+        "time": "11:00",
+        "name": "QVB (Queen Victoria Building) 구경",
+        "address": "455 George St, Sydney NSW 2000",
+        "hours": "09:00–18:00",
+        "desc": "로마네스크 건축, 스테인드글라스 돔, 유명한 시계. 부티크·카페 구경 (1시간)",
+        "note": "12/31 영업시간 9:00–18:00 기준, 출발 전 확인",
+        "lat": -33.8717161,
+        "lng": 151.2067008
+      },
+      {
+        "time": "11:50",
+        "name": "시드니 타운홀 (Sydney Town Hall) 사진",
+        "address": "483 George St, Sydney NSW 2000",
+        "hours": "08:00–18:00",
+        "desc": "QVB 바로 옆 역사 건물, 외관 사진 스팟 (15분)",
+        "note": "",
+        "lat": -33.8731575,
+        "lng": 151.2061157
+      },
+      {
+        "time": "12:20",
         "name": "서큘러키 산책",
         "address": "Circular Quay, Sydney NSW 2000",
         "hours": "-",
@@ -598,7 +618,7 @@
         "lng": 151.2126457
       },
       {
-        "time": "12:30",
+        "time": "12:45",
         "name": "Wild Sage (점심)",
         "address": "Exchange Place, 3 Sussex St, Barangaroo NSW 2000",
         "hours": "07:00–15:00",
