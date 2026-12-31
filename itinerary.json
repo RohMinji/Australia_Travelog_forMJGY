@@ -698,6 +698,16 @@
         "lng": 151.2151993
       },
       {
+        "time": "11:30",
+        "name": "로열 식물원 산책 (Royal Botanic Garden)",
+        "address": "Mrs Macquaries Rd, Sydney NSW 2000",
+        "hours": "-",
+        "desc": "무료 산책, 오페라 하우스 전망 · 맥쿼리 여사의 의자 사진 스팟",
+        "note": "1/1 개방 시간 확인",
+        "lat": -33.8642,
+        "lng": 151.2165
+      },
+      {
         "time": "14:30",
         "name": "호텔 휴식",
         "address": "803-813 George St, Haymarket NSW 2000",
