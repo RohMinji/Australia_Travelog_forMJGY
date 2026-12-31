@@ -708,62 +708,32 @@
         "lng": 151.201
       },
       {
-        "time": "13:00",
-        "name": "시드니대학교",
-        "address": "Camperdown NSW 2050",
-        "hours": "09:00–17:00(금)",
-        "desc": "고딕 양식 캠퍼스",
+        "time": "14:30",
+        "name": "호텔 휴식",
+        "address": "803-813 George St, Haymarket NSW 2000",
+        "hours": "-",
+        "desc": "점심 후 쉬기",
         "note": "",
-        "lat": -33.8884041,
-        "lng": 151.1867648
+        "lat": -33.8826478,
+        "lng": 151.2036672
       },
       {
-        "time": "15:00",
-        "name": "Uncle Tee's Crepes Newtown",
-        "address": "121a King St, Newtown NSW 2042 오스트레일리아",
-        "hours": "17:00-22:30",
-        "desc": "",
-        "note": ""
-      },
-      {
-        "time": "16:00",
-        "name": "Sydney Park",
-        "address": "416 Sydney Park Rd, Alexandria NSW 2015",
+        "time": "16:30",
+        "name": "바랑가루 리저브 산책",
+        "address": "Hickson Rd, Barangaroo NSW 2000",
         "hours": "24시간",
-        "desc": "도심 속 대형 공원, 노을 뷰",
+        "desc": "해 질 녘 산책, 오페라 전 여유롭게",
         "note": "",
-        "lat": -33.9098337,
-        "lng": 151.1851663
+        "lat": -33.857208,
+        "lng": 151.201206
       },
       {
-        "time": "17:00",
-        "name": "The Grounds of Alexandria (커피 & 케이크)",
-        "address": "7a/2 Huntley St, Alexandria NSW 2015",
-        "hours": "07:30–21:00",
-        "desc": "정원 같은 카페, Sydney Park에서 도보 10분 — 스몰카푸치노+디저트 추천",
-        "note": "",
-        "lat": -33.9106777,
-        "lng": 151.1941376
-      },
-      {
-        "time": "18:00",
-        "name": "Hanoi on King (뉴타운 저녁)",
-        "address": "126 King St, Newtown NSW 2042",
-        "hours": "11:00–21:00",
-        "desc": "분짜, 소고기 쌀국수 추천",
-        "note": "",
-        "lat": -33.8932831,
-        "lng": 151.1840488
-      },
-      {
-        "time": "19:00",
-        "name": "Black Star Pastry (디저트)",
-        "address": "1/325 King St, Newtown NSW 2042",
-        "hours": "09:30–20:00(목)",
-        "desc": "시드니 대표 디저트 — 딸기수박케이크(Strawberry Watermelon Cake) 꼭 먹어보기",
-        "note": "",
-        "lat": -33.8972123,
-        "lng": 151.1789963
+        "time": "18:30",
+        "name": "저녁 식사 (바랑가루 근처)",
+        "address": "-",
+        "hours": "-",
+        "desc": "오페라 시작 전 간단히",
+        "note": "식당은 미정, 19:30 공연 전 마무리"
       },
       {
         "time": "19:30",
@@ -771,7 +741,7 @@
         "address": "Sydney Opera House, Bennelong Point, Sydney NSW 2000",
         "hours": "-",
         "desc": "1월 1일 저녁 공연",
-        "note": "예매 확인 필요 · 저녁 식사 일정과 시간이 겹치는지 확인",
+        "note": "예매 확인 필요 · 서큘러키 쪽 도로 1/1 새벽까지 통제 가능, 도보 이동 시간 여유 있게",
         "lat": -33.8568,
         "lng": 151.2153
       }
